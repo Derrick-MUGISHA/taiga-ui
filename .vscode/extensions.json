@@ -1,9 +1,7 @@
 {
     "recommendations": [
-        "nrwl.angular-console",
-        "angular.ng-template",
+        "myml.vscode-markdown-plantuml-preview",
         "esbenp.prettier-vscode",
-        "firsttris.vscode-jest-runner",
-        "dbaeumer.vscode-eslint"
+        "jebbs.plantuml"
     ]
 }
