@@ -110,7 +110,7 @@
         "source-map": "$source-map"
     },
     "devDependencies": {
-        "@angular-devkit/build-angular": "19.2.19",
+        "@angular-devkit/build-angular": "22.3.0",
         "@angular-devkit/core": "19.2.19",
         "@angular-devkit/schematics": "19.2.19",
         "@angular/animations": "19.2.15",
