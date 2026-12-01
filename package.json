@@ -124,7 +124,7 @@
         "@angular/platform-browser": "19.2.15",
         "@angular/platform-browser-dynamic": "19.2.15",
         "@angular/router": "19.2.15",
-        "@nx/angular": "21.6.4",
+        "@nx/angular": "24.1.0",
         "@nx/jest": "21.6.4",
         "@nx/workspace": "21.6.4",
         "@schematics/angular": "19.2.19",
